@@ -1,0 +1,232 @@
+type: collection.insomnia.rest/5.0
+name: My first collection
+meta:
+  id: wrk_2ee66903b78f468aaf1a98d31ed97d4b
+  created: 1755780055714
+  modified: 1755780055714
+  description: ""
+collection:
+  - url: http://localhost:3000/tarefas
+    name: GET /tarefas – listar
+    meta:
+      id: req_5fa517c06247471ab06e88f8842d55b6
+      created: 1755780055842
+      modified: 1755782262013
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055842
+    method: GET
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas
+    name: POST /tarefas – criar
+    meta:
+      id: req_484fbf8590d64d388ea630e224787ae8
+      created: 1755780281560
+      modified: 1755782269763
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055835.75
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+           "nome": "Estudar API REST",
+           "prioridade": 1,
+           "concluida": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas/b26b
+    name: GET /tarefas/{id} – por id
+    meta:
+      id: req_2d419098b632441d86643de010766c4c
+      created: 1755781495892
+      modified: 1755782279100
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055832.625
+    method: GET
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas/1
+    name: GET /tarefas/1 – não encontrado
+    meta:
+      id: req_a9513302462a4069874237342b98ab90
+      created: 1755781806118
+      modified: 1755782286587
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055831.0625
+    method: GET
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas/b26b
+    name: PUT /tarefas/{id} – atualizar
+    meta:
+      id: req_704900388df44bc3b3fb1b202c5b0fac
+      created: 1755781866858
+      modified: 1755782295914
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055830.2812
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |
+        {
+           "nome": "Estudar API REST",
+           "prioridade": 2,
+           "concluida": true
+        }
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas/b26b
+    name: PATCH /tarefas/{id} – atualizar parcia
+    meta:
+      id: req_5223e0a2ec9f499ca29eeffc548412dd
+      created: 1755782007581
+      modified: 1755782303688
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055829.5
+    method: PATCH
+    body:
+      mimeType: application/json
+      text: |
+        {
+           "concluida": false
+        }
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/tarefas/b26b
+    name: DELETE /tarefas/{id} – remover
+    meta:
+      id: req_eec22f5d539d46acbe95c02af6f8a968
+      created: 1755782064957
+      modified: 1755782310894
+      isPrivate: false
+      description: ""
+      sortKey: -1755780055823.25
+    method: DELETE
+    parameters:
+      - id: pair_1e9e112dbbfb4b2e9c90428a529d446e
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_1fca6b88324ca8cfd75e67922c71f585b9663ae0
+    created: 1755780055723
+    modified: 1755780055723
+environments:
+  name: Base Environment
+  meta:
+    id: env_1fca6b88324ca8cfd75e67922c71f585b9663ae0
+    created: 1755780055719
+    modified: 1755780055719
+    isPrivate: false
